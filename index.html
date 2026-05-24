@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joseph Botros</title>
+    <link rel="icon" type="image/svg+xml" href="hero.png">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">J</a>
+            <ul class="nav-menu">
+                <li><a href="#hero" class="nav-link">Home</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li>
+                    <button class="theme-toggle-btn" id="theme-toggle" title="Toggle Light/Dark Mode">
+                        <i class="fas fa-moon" id="theme-icon"></i>
+                    </button>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container">
+        <section id="hero" class="hero">
+            <div class="hero-text">
+                <h1>Joseph Botros</h1>
+                <h3>I'm a <span id="typewriter"></span><span class="cursor">|</span></h3>
+                <div class="social-icons">
+                    <a href="https://github.com/JosephBotros47/JosephBotros47" target="_blank" title="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/joseph-botros-wilson-4611a9341/" target="_blank" title="LinkedIn">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=josephbotroslll@gmail.com&su=Contact%20from%20Portfolio" target="_blank" title="Email">
+                    <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+                <p>
+                    Passionate about solving programming challenges and building complete software systems. I aim to utilize my academic studies and skills in Data Structures and Algorithms to achieve professional excellence in Data Engineering and Artificial Intelligence.
+                </p>
+                <a href="https://drive.google.com/file/d/10ij6jf2aIZqyTK4xIg3nIvWKlwp9XbmT/view?usp=sharing" target="_blank" class="resume-btn" download>
+                    <i class="fas fa-file-download"></i> Download My Resume
+                </a>
+            </div>
+            <div class="hero-image">
+                <img src="rhero1.png" alt="Joseph Botros Portrait">
+            </div>
+        </section>
+
+        <section id="skills">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-tag">Python</div>
+                <div class="skill-tag">C++</div>
+                <div class="skill-tag">C#</div>
+                <div class="skill-tag">Object-Oriented Programming (OOP)</div>
+                <div class="skill-tag">Data Structures & Algorithms</div>
+                <div class="skill-tag">SQL</div>
+                <div class="skill-tag">Huggingface</div>
+                <div class="skill-tag">Competitive Programming (ICPC)</div>
+                <div class="skill-tag">Power BI & Data Visualization</div>
+                <div class="skill-tag">Front HTML CSS Jasvascript Engineer</div>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3>Digital Bank System</h3>
+                    <p>A comprehensive digital banking system developed using C# and Object-Oriented Programming (OOP) concepts to efficiently manage accounts and banking operations.</p>
+                    <a href="https://github.com/JosephBotros47/Bank-System" class="github-link" target="_blank">View on GitHub</a>
+                </div>
+                
+                <div class="project-card">
+                    <h3>Library System Management</h3>
+                    <p>A library management system to track books and borrowing processes, built with C# using robust data structures to ensure fast access and modification.</p>
+                    <a href="https://github.com/JosephBotros47/Library-Management-System" class="github-link" target="_blank">View on GitHub</a>
+                </div>
+                
+                <div class="project-card">
+                    <h3>Front end Portfolio</h3>
+                    <p>Using Html, Css and java script I created a front end project.</p>
+                    <a href="https://github.com/JosephBotros47/Bemwa-wagih1" class="github-link" target="_blank">View on GitHub</a>
+                </div>
+
+                <div class="project-card">
+                    <h3>Power BI Data Visualization Dashboard</h3>
+                    <p>This project focuses on transforming raw data into an interactive and visually appealing dashboard using Power BI. The primary goal was to create a comprehensive analytical tool that allows users to gain insights and monitor key metrics effectively.</p>
+                    <a href="https://github.com/JosephBotros47/Bower-Bi-data-visualization-Dashboard" class="github-link" target="_blank">View on GitHub</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2 class="section-title">Message me to Action</h2>
+            <div class="contact-wrapper">
+                <form action="https://api.web3forms.com/submit" method="POST" class="contact-form" id="portfolio-form">
+                    <input type="hidden" name="access_key" value="5bc41b18-82ed-405a-bc8e-2f1d1023ed0f">
+                    <label for="name">Name : </label>
+                    <input type="text" name="name" placeholder="Joseph Botros" required>
+                    <label for="email">Email : </label>
+                    <input type="email" name="email" placeholder="fortest@gmail.com" required>
+                    <label for="message">Message : </label>
+                    <textarea name="message" placeholder="Your Message..." required></textarea>
+                    <button type="submit">Send Message</button>
+                    <div id="form-result" style="margin-top: 1rem; font-weight: bold; text-align: center;"></div>
+                </form>
+                <div class="illustration-container">
+                    <img src="illu.svg" alt="Developer Illustration" class="animated-svg" />
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>Crafted with passion by <span>Joseph Botros</span> © 2026</p>
+    </footer>
+
+    <script>
+        const themeToggleBtn = document.getElementById('theme-toggle');
+        const themeIcon = document.getElementById('theme-icon');
+        
+        const currentTheme = localStorage.getItem('theme');
+        if (currentTheme) {
+            document.documentElement.setAttribute('data-theme', currentTheme);
+            if (currentTheme === 'light') {
+                themeIcon.className = 'fas fa-sun';
+            }
+        }
+
+        themeToggleBtn.addEventListener('click', () => {
+            let theme = document.documentElement.getAttribute('data-theme');
+            
+            if (theme === 'light') {
+                document.documentElement.setAttribute('data-theme', 'dark');
+                themeIcon.className = 'fas fa-moon';
+                localStorage.setItem('theme', 'dark');
+            } else {
+                document.documentElement.setAttribute('data-theme', 'light');
+                themeIcon.className = 'fas fa-sun';
+                localStorage.setItem('theme', 'light');
+            }
+        });
+    </script>
+</body>
+</html>
